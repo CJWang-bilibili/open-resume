@@ -1,0 +1,12 @@
+{
+  "build": {
+    "command": "npx prisma generate && npm run build"
+  },
+  "env": {
+    "DATABASE_URL": "@postgresql",
+    "NEXTAUTH_URL": "https://your-domain.zeabur.app",
+    "NEXTAUTH_SECRET": "@secret",
+    "GITHUB_CLIENT_ID": "@github-client-id",
+    "GITHUB_CLIENT_SECRET": "@github-client-secret"
+  }
+}
